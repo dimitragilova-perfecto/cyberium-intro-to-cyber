@@ -1,4 +1,3 @@
-# cyberium-intro-to-cyber
 # Cyberium Academy – Intro to Cyber (XE101)
 
 ## Overview
